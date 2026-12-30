@@ -841,13 +841,12 @@ input:focus {
           <p class="error" id="api-key-error" hidden></p>
           <div class="or-divider" aria-hidden="true">or</div>
           <button type="button" class="btn btn-ghost key-paste-btn" id="paste-btn" aria-describedby="paste-hint">Paste from clipboard</button>
-          <p class="field-hint" id="paste-hint">Pastes the key from the clipboard into this field (masked). The clipboard is left unchanged. Generate uses the key once, then clears the field.</p>
         </div>
 
         <div class="field">
           <label for="pin">PIN</label>
           <input id="pin" name="pin" type="password" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="off" aria-describedby="pin-hint pin-error">
-          <p class="field-hint" id="pin-hint">6 digits. Used together with this browser to encrypt saved keys. Never stored; cannot be recovered.</p>
+          <p class="field-hint" id="pin-hint">Enter any 6-digit code. You'll need it later to decrypt the API key.</p>
           <p class="error" id="pin-error" hidden></p>
         </div>
 
